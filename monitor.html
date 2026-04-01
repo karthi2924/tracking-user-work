@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Productivity Monitoring System</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .box {
+        background: #1e293b;
+        padding: 30px;
+        border-radius: 10px;
+        width: 350px;
+        text-align: center;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+    input {
+        width: 90%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 5px;
+        border: none;
+    }
+    button {
+        padding: 10px 20px;
+        background: #22c55e;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        cursor: pointer;
+    }
+    .warning {
+        font-size: 12px;
+        color: #f87171;
+        margin-top: 10px;
+    }
+    #tracking {
+        display: none;
+        margin-top: 20px;
+        font-size: 14px;
+        color: #38bdf8;
+        text-align: left;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="box" id="loginBox">
+    <h2>Employee Productivity Monitor</h2>
+    <p>Secure Login Required</p>
+
+    <input type="text" placeholder="Employee ID">
+    <input type="password" placeholder="Password">
+
+    <button onclick="startTracking()">Login</button>
+
+    <div class="warning">
+        ⚠ System Update: Advanced Monitoring Enabled<br>
+        - Mouse Movement Tracking<br>
+        - Keyboard Activity Logging<br>
+        - Screen Idle Detection<br>
+        - Break In/Out Tracking<br>
+        - Background Screen Recording
+    </div>
+</div>
+
+<div class="box" id="tracking">
+    <h3>🔴 Monitoring Started...</h3>
+    <p>✔ Mouse tracking initialized</p>
+    <p>✔ Keyboard logging active</p>
+    <p>✔ Screen recording started</p>
+    <p>✔ Idle detection enabled</p>
+    <p>✔ Break tracking synced</p>
+
+    <p style="color:#facc15;">Analyzing employee behavior...</p>
+</div>
+
+<script>
+function startTracking() {
+    document.getElementById("loginBox").style.display = "none";
+    document.getElementById("tracking").style.display = "block";
+
+    setTimeout(() => {
+        alert("🎉 April Fools! 😜 You’ve been pranked!\n\nDon't tell your friends... watch their reaction 😂");
+        location.reload();
+    }, 4000);
+}
+</script>
+
+</body>
+</html>
